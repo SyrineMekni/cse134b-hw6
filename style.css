@@ -296,5 +296,9 @@ fact-panel {
     color: var(--panel-text, black);
 }
 
-
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
 
