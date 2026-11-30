@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Vanilla Velvet",
+        "slug": "vanilla-velvet",
+        "summary": "A smooth and creamy avocado pudding with vanilla.",
+        "description": "Vanilla Velvet combines the natural creaminess of avocado with the delicate flavor of vanilla for a satisfying and nourishing treat."
+    },
+    {
+        "title": "Chocolate Peanut Butter",
+        "slug": "chocolate-peanut-butter",
+        "summary": "A rich chocolate avocado pudding with peanut butter.",
+        "description": "This pudding combines avocado, chocolate and peanut butter to create a creamy treat with a rich and nutty flavor."
+    },
+    {
+        "title": "Red Berries & Beets",
+        "slug": "red-berries-beets",
+        "summary": "A colorful avocado pudding with red berries and beets.",
+        "description": "This pudding combines the natural creaminess of avocado with the fruity flavor of red berries and the earthy notes of beets."
+    },
+    {
+    "title": "Coconut & Lucuma",
+    "slug": "coconut-lucuma",
+    "summary": "A creamy avocado pudding with coconut and lucuma.",
+    "description": "This pudding combines creamy avocado with tropical coconut and the naturally sweet flavor of lucuma."
+    }
+]

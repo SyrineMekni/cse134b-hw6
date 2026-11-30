@@ -1,0 +1,22 @@
+---
+layout: layout.njk
+pagination:
+    data: puddings
+    size: 1
+    alias: pudding
+permalink: "puddings/{{ pudding.slug }}/index.html"
+eleventyComputed:
+    title: "{{ pudding.title }}"
+---
+
+<h1>{{ pudding.title }}</h1>
+
+<article>
+    <p>{{ pudding.summary }}</p>
+    <p>{{ pudding.description }}</p>
+</article>
+
+<p>
+    <a href="/puddings.html">Back to Signature Puddings</a>
+</p>
+
