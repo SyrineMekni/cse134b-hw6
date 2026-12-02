@@ -25,3 +25,30 @@ permalink: puddings.html
         </article>
     {% endfor %}
 </section>
+<section aria-label="Nutrition calculator">
+    <p>
+        Explore the estimated nutritional values of our sample puddings.
+        These simplified recipes are for demonstration purposes only
+        and do not represent official Pudology nutritional values.
+    </p>
+
+    <label for="serving-select">Display nutrition:</label>
+
+    <select id="serving-select">
+        <option value="serving">Per sample serving</option>
+        <option value="100g">Per 100 grams</option>
+    </select>
+
+    <nutrition-calculator></nutrition-calculator>
+
+    <noscript>
+    <h2>Pudology Nutrition Calculator</h2>
+    <p>
+        The nutrition calculator requires JavaScript.
+        Please enable JavaScript to explore nutritional values.
+    </p>
+</noscript>
+</section>
+
+<script src="/nutrition-calculator.js" defer></script>
+

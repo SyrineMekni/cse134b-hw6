@@ -302,3 +302,51 @@ img {
     height: auto;
 }
 
+/* HW6 Nutrition Calculator */
+
+nutrition-calculator {
+    display: block;
+    background-color: var(--page-bg);
+    color: var(--page-text);
+    border: 2px solid var(--light-avocado-green);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+nutrition-calculator button,
+nutrition-calculator select,
+#serving-select {
+    font: inherit;
+    padding: 8px;
+    margin: 8px;
+    max-width: 100%;
+    border-radius: 6px;
+    background-color: var(--page-bg);
+    color: var(--page-text);
+}
+
+.nutrition-results ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nutrition-results li {
+    padding: 8px;
+    border-bottom: 1px solid var(--light-avocado-green);
+}
+nutrition-calculator:empty {
+    display: none;
+}
+
+section:has(nutrition-calculator:empty) #serving-select,
+section:has(nutrition-calculator:empty) label[for="serving-select"] {
+    display: none;
+}
+
+section[aria-label="Nutrition calculator"] {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+}
