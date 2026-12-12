@@ -1,0 +1,51 @@
+---
+layout: layout.njk
+title: Pudology Macro Scaler
+permalink: macro-scaler.html
+---
+
+<section id="form-view">
+    <h1>Pudology Macro Scaler</h1>
+    <h2>Vanilla Velvet</h2>
+
+    <p>Calculate the estimated macros for your puddings.</p>
+    <p>These sample nutritional values are for demonstration purposes only.</p>
+
+    <form id="macro-form">
+        <label for="quantity">Number of puddings:</label>
+
+        <input type="number" id="quantity"
+               min="1" step="1" value="1" required>
+
+        <button type="submit" id="calculate">
+            Calculate Macros
+        </button>
+    </form>
+
+    <p id="message" role="status"></p>
+</section>
+
+<section id="result-view" hidden>
+    <h1>Nutrition Results</h1>
+
+    <p>Vanilla Velvet</p>
+    <p>Number of puddings: <span id="count"></span></p>
+
+    <p>Protein: <span id="protein"></span> g</p>
+    <p>Fat: <span id="fat"></span> g</p>
+    <p>Carbohydrates: <span id="carbs"></span> g</p>
+    <p>Fiber: <span id="fiber"></span> g</p>
+
+    <p>Sample nutritional values for demonstration purposes only.</p>
+
+    <button id="back" type="button">
+        Back to Calculator
+    </button>
+</section>
+
+<noscript>
+    <p>The Macro Scaler requires JavaScript.</p>
+</noscript>
+
+<script src="/macro-scaler.js" defer></script>
+

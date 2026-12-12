@@ -107,3 +107,30 @@ I would run `npm run build` before and after adding the comment and check the ho
 ![AI maintainability review - Part 1](ai-review-1.png)
 
 ![AI maintainability review - Part 2](ai-review-2.png)
+
+
+---
+
+## Extra Credit - Pudology Macro Scaler
+
+I created a small single-page app that calculates the estimated macros for a selected number of Vanilla Velvet puddings.
+
+The HTML is in `macro-scaler.njk`, and the JavaScript is in `macro-scaler.js`.
+
+I use `form.addEventListener("submit", ...)` to handle the form submission and `fetch()` to send the following request:
+
+- Endpoint: https://api.oq-134b.site/validate-inputs
+- Method: POST
+- Header: Content-Type: application/json
+- Body: JSON.stringify({ inputs: { quantity: count } })
+
+I check `response.ok`, read the JSON response, and use `data.inputs.quantity` in `showResult()` to calculate and display the results.
+
+Without `preventDefault()`, the browser would submit the form normally and reload or navigate away from the page.
+
+I use `history.pushState()`, `URLSearchParams`, and `popstate` to support shareable URLs, refresh, and browser Back and Forward.
+
+I successfully tested the calculations, POST request, URL sharing, browser history, error handling, and retry functionality locally in Chrome.
+
+The nutritional values are for demonstration purposes only.
+
