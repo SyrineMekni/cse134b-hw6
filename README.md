@@ -7,15 +7,30 @@ https://github.com/SyrineMekni/cse134b-hw6
 
 ## Deployed Website
 
-[Insert HW6 deployment URL]
+https://cse134b-hw6.pages.dev/
 
 ## Installation, Build, and Preview Instructions
+
+Tested with Node.js v26.13.1. The generated output folder is `_site`.
 
 1. Clone the repository.
 2. Run `npm ci` to install dependencies.
 3. Run `npm run build` to generate the website.
 4. Run `npm run start` to start the local server.
 5. Open http://localhost:8080/ in your browser.
+
+## Rebuild Checks for Parts 1 and 2
+
+**Part 1:** Editing `_includes/footer.njk` and running `npm run build` updates the shared footer across the website.
+
+- Homepage: https://cse134b-hw6.pages.dev/
+- About: https://cse134b-hw6.pages.dev/about.html
+- Signature Puddings: https://cse134b-hw6.pages.dev/puddings.html
+
+**Part 2:** I added Coconut & Lucuma to `_data/puddings.json` and rebuilt the website. Eleventy automatically updated the collection index and generated a new detail page using `pudding-detail.njk`.
+
+- Collection index: https://cse134b-hw6.pages.dev/puddings.html
+- New detail page: https://cse134b-hw6.pages.dev/puddings/coconut-lucuma/
 
 ## Project Overview
 
@@ -112,6 +127,8 @@ I would run `npm run build` before and after adding the comment and check the ho
 ---
 
 ## Extra Credit - Pudology Macro Scaler
+
+Deployed app: https://cse134b-hw6.pages.dev/macro-scaler.html
 
 I created a small single-page app that calculates the estimated macros for a selected number of Vanilla Velvet puddings.
 
